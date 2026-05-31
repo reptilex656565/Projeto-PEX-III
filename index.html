@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assistente de Currículo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Assistente de Currículo</h1>
+    <p>Geração automática de currículos profissionais</p>
+</header>
+
+<div class="container">
+
+    <!-- FORM -->
+    <div class="card">
+        <h2 class="title">Dados do candidato</h2>
+
+        <label>Nome</label>
+        <textarea id="nome" placeholder="Insira seu nome"></textarea>
+
+        <label>Data de Nascimento</label>
+        <textarea id="nascimento" placeholder="Insira sua data de nascimento (dd/mm/aaaa)"></textarea>
+
+        <label>Profissão</label>
+        <textarea id="profissao" placeholder="Insira sua profissão"></textarea>
+
+        <label>Resumo profissional</label>
+        <textarea id="resumo" placeholder="Insira um resumo de como você atuava em seus antigos trabalhos."></textarea>
+
+        <label>Experiências</label>
+        <textarea id="experiencia" placeholder="Descreva brevemente a sua experiência profissional"></textarea>
+
+        <label>Formação</label>
+        <textarea id="formacao" placeholder="Escreva seus cursos adicionais e nível de escolaridade atual (Cursando, completo ou incompleto)"></textarea>
+
+        <label>Habilidades</label>
+        <textarea id="habilidades" placeholder="Insira habilidades que você possui (Ex: boa comunicação, línguas estrangeiras, habilidades com máquinas etc.)"></textarea>
+        
+        <label>Contato</label>
+        <textarea id="contato" placeholder="Insira suas informações de contato"></textarea>
+
+        <label>Modelo de currículo</label>
+        <select id="modelo">
+            <option value="formal">Formal</option>
+            <option value="compacto">Compacto</option>
+            <option value="dinamico">Dinâmico</option>
+        </select>
+
+        <button onclick="gerarCV()">Gerar Currículo</button>
+    </div>
+
+    <!-- OUTPUT -->
+    <div class="card">
+    <h2 class="title">Pré-visualização</h2>
+
+    <div class="cv" id="saida">Seu currículo aparecerá aqui...</div>
+
+    <button onclick="baixarPDF()">Baixar PDF</button>
+</div>
+
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script src="script.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
